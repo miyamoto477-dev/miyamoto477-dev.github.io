@@ -15,6 +15,7 @@ albumec:10000896
 amelion:10000115
 amelion:10000150
 amuood:10001170
+angfa:10008770
 apm24:10002135
 apm24:10002365
 areti:10000009
@@ -48,13 +49,16 @@ delishop:10000271
 drci-labo:10000244
 drink-partner:10000297
 e-kitchen:10096368
+e-kitchen:10097190
 e-kurashi:10000628
 enetroom:10149503
 ennshopstore:10000061
 enterb:10000148
+esteelauder:10001228
 etvos:10000722
 f222038-numazu:10000205
 f261009-kyoto:10001566
+f404012-kotake:10000550
 fancl-shop:10000036
 fancl-shop:10009087
 fancl-shop:10009749
@@ -104,6 +108,7 @@ importshopaqua:10000488
 importshopaqua:10008009
 itoman:10000023
 itsube-souken:10000266
+itsumococo:10000000
 jewlinge:10006247
 k-home:10062336
 k-kitchen:10113653
@@ -112,6 +117,8 @@ katariyashop:10000441
 kerastase-varie:10000003
 kerastase-varie:10000005
 kiehls:10000018
+kiehls:10000083
+kiso:10000088
 kiso:10000153
 kobe-beauty-labo:10000074
 kobe-beauty-labo:10000508
@@ -147,6 +154,7 @@ luire:10004549
 luire:10004629
 luire:10005100
 luire:10006143
+mahou-soap:10000235
 mahou-soap:10000422
 makuraken:10000001
 marieanne-8:10000521
@@ -166,6 +174,7 @@ mottole-shop:10000182
 mottole-shop:10000212
 mpowjapan:10000823
 mugi-teshi:10000004
+nacre-beaute:10000006
 nagomisabo:10001629
 nagomisabo:10001630
 naturalcosmetic:10001919
@@ -250,6 +259,7 @@ ultora:10000033
 valx:10000057
 virginbeautyshop:10004490
 wavewave:10000010
+ya-man:10002226
 ya-man:10002320
 ya-man:10002535
 yancomstore:10002085
