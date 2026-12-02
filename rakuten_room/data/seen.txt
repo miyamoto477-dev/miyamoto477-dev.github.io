@@ -1,6 +1,7 @@
 129-ink:10000002
 129-ink:10000018
 129-ink:10000036
+129-ink:10000047
 40s-skincare:10000112
 40s-skincare:10000159
 a-cueb:10000020
@@ -12,6 +13,7 @@ ajigen1994:10000020
 akaran:10000001
 akaran:10000019
 albumec:10000896
+albumec:10001525
 amelion:10000115
 amelion:10000150
 amuood:10001170
@@ -31,6 +33,7 @@ babycresco:10000472
 baselab:10000308
 baselab:10000361
 baselab:10000410
+bathlier:10008745
 bathroom:10003774
 baumjapan:10000010
 beautypark2017:10002301
@@ -62,6 +65,7 @@ etvos:10000722
 f202118-nakano:10000622
 f222038-numazu:10000205
 f261009-kyoto:10001566
+f261009-kyoto:10005363
 f404012-kotake:10000550
 fancl-shop:10000036
 fancl-shop:10009087
@@ -133,6 +137,7 @@ koyama-p:10012324
 kukuya:10000117
 kurashi-genson:10000010
 kyowashokken:10000091
+kyunan:10001074
 lasoie:10000000
 latuna:10000005
 latuna:10000022
@@ -233,6 +238,8 @@ shinnihonseiyaku:10000695
 shirokuma-cosme:10000020
 shokunohakobune:10000189
 shokunohakobune:10000190
+sisterann:10000068
+skindesign:10000219
 slow-foods:10000958
 smc:10000368
 smilelife-shop01:10000000
@@ -250,6 +257,7 @@ tenman-kosho-yakubo:10000000
 tenman-kosho-yakubo:10000039
 tescom-japan:10000036
 the-beautopia:10000002
+thetoplandgiftstore:10000095
 tokiiro64:10000002
 tonyatonya:10000021
 tonyatonya:10000023
@@ -264,10 +272,12 @@ tsurunishi:10000267
 tsurunishi:10000288
 tsurunishi:10000666
 tvert:10000045
+tvert:10000292
 ukaofficial:10000000
 ultora:10000033
 valx:10000057
 virginbeautyshop:10004490
+vtcosmetic-official:10001951
 wavewave:10000010
 ya-man:10002226
 ya-man:10002320
