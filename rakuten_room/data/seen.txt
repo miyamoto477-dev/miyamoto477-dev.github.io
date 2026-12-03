@@ -1,10 +1,12 @@
 129-ink:10000002
 129-ink:10000018
+129-ink:10000025
 129-ink:10000036
 129-ink:10000047
 40s-skincare:10000112
 40s-skincare:10000159
 a-cueb:10000020
+adom:10000158
 adpentel:10000085
 agetuya:10000048
 ai-corp:10000035
@@ -61,11 +63,14 @@ ennshopstore:10000061
 enterb:10000148
 esteelauder:10001228
 esteelauder:10001229
+esteelauder:10001235
 etvos:10000722
+excitech:10000034
 f202118-nakano:10000622
 f222038-numazu:10000205
 f261009-kyoto:10001566
 f261009-kyoto:10005363
+f334618-yakage:10000039
 f404012-kotake:10000550
 fancl-shop:10000036
 fancl-shop:10009087
@@ -105,6 +110,7 @@ higashi:10000066
 hitidear:10000173
 hitoiro:10002956
 honwa:10000010
+hoshinoya-bodyscrub:10000000
 hoshinoya-bodyscrub:10000007
 houseofrose-shop:10000037
 hugkumi:10000351
@@ -188,6 +194,7 @@ mugi-teshi:10000004
 nacre-beaute:10000006
 nagomisabo:10001629
 nagomisabo:10001630
+naturalcosmetic:10000888
 naturalcosmetic:10001919
 naturavie:10000171
 naturavie:10000173
@@ -198,6 +205,7 @@ nissoplus:10000007
 nissoplus:10000022
 nissoplus:10000237
 oga:10127229
+oga:10200300
 orlando:10000103
 otokukan:10000104
 p-antiaging:10000046
@@ -244,6 +252,7 @@ slow-foods:10000958
 smc:10000368
 smilelife-shop01:10000000
 sokamocka:10000002
+stars-store:10000116
 suisosum-shop:10000001
 suisosum-shop:10000192
 suisosum-shop:10000193
@@ -252,6 +261,7 @@ t-interior:10000230
 t-pro:10000053
 takeuchi-labo:10000074
 takeuchi-labo:10000329
+tea-agent:10001066
 tempostar:10000001
 tenman-kosho-yakubo:10000000
 tenman-kosho-yakubo:10000039
