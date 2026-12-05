@@ -16,11 +16,13 @@ akaran:10000001
 akaran:10000019
 albumec:10000896
 albumec:10001525
+albumec:10001585
 amelion:10000115
 amelion:10000150
 amuood:10001170
 angfa:10008770
 apm24:10002135
+apm24:10002137
 apm24:10002365
 areti:10000009
 areti:10000059
@@ -42,11 +44,13 @@ beautypark2017:10002301
 beautypark2017:10002719
 beneru:10000014
 bicle:10000089
+body-care-ssr:10000107
 brightage-regain:10000021
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
 chashoan:10000979
 clinique:10000149
+clinique:10001363
 cocofashop:10000031
 coconial:10005056
 comodesukoyaka:10000643
@@ -72,6 +76,7 @@ f261009-kyoto:10001566
 f261009-kyoto:10005363
 f334618-yakage:10000039
 f404012-kotake:10000550
+f404021-kurate:10000265
 fancl-shop:10000036
 fancl-shop:10009087
 fancl-shop:10009749
@@ -177,6 +182,7 @@ marieanne-8:10000521
 mcosme-style:10001779
 medlf:10000047
 megu:10000054
+menscosme-zigen:10000002
 midorinomori:10000005
 mikirona:10000048
 mikirona:10000085
@@ -204,12 +210,14 @@ nissoplus:10000002
 nissoplus:10000007
 nissoplus:10000022
 nissoplus:10000237
+norganic:10000076
 oga:10127229
 oga:10200300
 orlando:10000103
 otokukan:10000104
 p-antiaging:10000046
 p-antiaging:10000142
+p-antiaging:10000170
 plage-mb:10000070
 plywood:10002234
 plywood:10018034
@@ -269,6 +277,7 @@ tescom-japan:10000036
 the-beautopia:10000002
 thetoplandgiftstore:10000095
 tokiiro64:10000002
+tonyatonya:10000001
 tonyatonya:10000021
 tonyatonya:10000023
 tonyatonya:10000033
@@ -277,6 +286,7 @@ tonyatonya:10000050
 townland:10000033
 trade-abc:10012389
 tsumugi-cosme:10000010
+tsurunishi:10000259
 tsurunishi:10000265
 tsurunishi:10000267
 tsurunishi:10000288
