@@ -1,4 +1,5 @@
 129-ink:10000002
+129-ink:10000016
 129-ink:10000018
 129-ink:10000025
 129-ink:10000036
@@ -13,6 +14,8 @@ adpentel:10000085
 agetuya:10000048
 ai-corp:10000035
 aibeaute:10000029
+aibeaute:10000033
+aibeaute:10000087
 ajigen1994:10000020
 akaran:10000001
 akaran:10000019
@@ -30,6 +33,7 @@ apm24:10002137
 apm24:10002365
 areti:10000009
 areti:10000059
+areti:10000061
 areti:10000115
 asukapainting:10000028
 asukapainting:10000039
@@ -55,6 +59,7 @@ brightage-regain:10000021
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
 chashoan:10000979
+cicib:10002793
 clinique:10000149
 clinique:10001363
 cocofashop:10000031
@@ -78,6 +83,7 @@ etvos:10000722
 exception5251:10000489
 excitech:10000034
 excitech:10000303
+f062111-higashine:10000452
 f192023-fujiyoshida:10000414
 f192139-koshu:10000474
 f202118-nakano:10000622
@@ -133,6 +139,7 @@ hoshinoya-bodyscrub:10000000
 hoshinoya-bodyscrub:10000007
 houseofrose-shop:10000037
 hugkumi:10000351
+iapos:10000018
 import-garden:10002770
 import-garden:10002802
 import-garden:10002858
@@ -260,6 +267,7 @@ risou:10000380
 roomy:10014744
 roomy:10015651
 rosette-shop:10000008
+ru-collagen:10000136
 rush-mall:10012650
 saladcosmo:10001169
 salonmoon:10000013
@@ -271,6 +279,7 @@ shinnihonseiyaku:10000478
 shinnihonseiyaku:10000479
 shinnihonseiyaku:10000695
 shirokuma-cosme:10000020
+shirokuma-cosme:10000077
 shokunohakobune:10000189
 shokunohakobune:10000190
 sisterann:10000068
@@ -307,6 +316,7 @@ townland:10000033
 trade-abc:10012389
 tsumugi-cosme:10000010
 tsurunishi:10000259
+tsurunishi:10000260
 tsurunishi:10000265
 tsurunishi:10000267
 tsurunishi:10000288
