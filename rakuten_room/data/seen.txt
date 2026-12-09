@@ -9,8 +9,10 @@
 40s-skincare:10000159
 a-cueb:10000020
 a-cueb:10000286
+a-cueb:10004890
 adom:10000158
 adpentel:10000085
+aequalis:10000098
 agetuya:10000048
 ai-corp:10000035
 aibeaute:10000029
@@ -37,6 +39,7 @@ areti:10000061
 areti:10000115
 asukapainting:10000028
 asukapainting:10000039
+atomya:10000151
 auc-infuc:10000018
 auc-tokutoku:10062939
 aurora77:10000564
@@ -62,6 +65,7 @@ chashoan:10000979
 cicib:10002793
 clinique:10000149
 clinique:10001363
+cocofashop:10000028
 cocofashop:10000031
 coconial:10005056
 comodesukoyaka:10000643
@@ -75,6 +79,7 @@ e-kitchen:10097190
 e-kurashi:10000628
 enetroom:10149503
 ennshopstore:10000061
+enterb:10000010
 enterb:10000148
 esteelauder:10001228
 esteelauder:10001229
@@ -87,6 +92,7 @@ f062111-higashine:10000452
 f192023-fujiyoshida:10000414
 f192139-koshu:10000474
 f202118-nakano:10000622
+f205907-iizuna:10001210
 f222038-numazu:10000205
 f261009-kyoto:10001566
 f261009-kyoto:10005363
@@ -197,6 +203,7 @@ luire:10004629
 luire:10005100
 luire:10005782
 luire:10006143
+luire:10006188
 mahou-soap:10000235
 mahou-soap:10000422
 makuraken:10000001
@@ -221,6 +228,8 @@ motebeauty:10052743
 mottole-shop:10000182
 mottole-shop:10000212
 mpowjapan:10000823
+mtgec-beauty:10001978
+mtgec-beauty:10002142
 mugi-teshi:10000004
 nacre-beaute:10000006
 nagomisabo:10001629
@@ -321,6 +330,7 @@ tsurunishi:10000265
 tsurunishi:10000267
 tsurunishi:10000288
 tsurunishi:10000666
+tsurunishi:10000761
 tvert:10000045
 tvert:10000292
 ukaofficial:10000000
