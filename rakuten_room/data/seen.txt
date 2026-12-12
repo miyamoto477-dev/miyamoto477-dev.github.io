@@ -76,6 +76,7 @@ comodesukoyaka:10000643
 comodesukoyaka:10000666
 comodesukoyaka:10000746
 comodesukoyaka:10000974
+creaswing:10000015
 creaswing:10000017
 dalba:10000011
 delishop:10000271
@@ -85,6 +86,7 @@ drink-partner:10000297
 e-kitchen:10096368
 e-kitchen:10097190
 e-kurashi:10000628
+elplus:10000797
 enetroom:10149503
 ennshopstore:10000061
 enterb:10000010
@@ -181,6 +183,7 @@ kiso:10000091
 kiso:10000153
 kobe-beauty-labo:10000074
 kobe-beauty-labo:10000508
+kobe-beauty-labo:10000543
 kodawari-ichiban:10093260
 kouseisyouten:10001776
 koyama-p:10012324
@@ -188,6 +191,7 @@ kukuya:10000117
 kurashi-genson:10000010
 kyowashokken:10000091
 kyunan:10001074
+lacasta:10000464
 lasoie:10000000
 lasoie:10000023
 latuna:10000005
@@ -219,6 +223,7 @@ luire:10005782
 luire:10006143
 luire:10006188
 lululun-shop:10000189
+lululun-shop:10000476
 mahou-soap:10000235
 mahou-soap:10000422
 makuraken:10000001
@@ -238,6 +243,7 @@ mikirona:10000085
 milicute-himawari:10000017
 mishii-list:10000035
 mishii-list:10000240
+mishii-list:10001634
 moroccanoil:10000064
 motebeauty:10000497
 motebeauty:10000839
@@ -259,6 +265,7 @@ naturavie:10000171
 naturavie:10000173
 nemuri-seisakusyo:10000029
 next-online:10000242
+nissin-llc:10000011
 nissoplus:10000002
 nissoplus:10000007
 nissoplus:10000022
@@ -316,6 +323,7 @@ shokunohakobune:10000189
 shokunohakobune:10000190
 sisterann:10000068
 skindesign:10000219
+sleeptracker:10000753
 slow-foods:10000958
 smc:10000368
 smilelife-shop01:10000000
@@ -340,6 +348,7 @@ tescom-japan:10000036
 the-beautopia:10000002
 thetoplandgiftstore:10000095
 tokiiro64:10000002
+tokiiro64:10000016
 tonyatonya:10000001
 tonyatonya:10000021
 tonyatonya:10000023
@@ -368,6 +377,7 @@ valx:10000057
 virginbeautyshop:10004490
 vtcosmetic-official:10001951
 wavewave:10000010
+x-plosion:10000023
 ya-man:10002226
 ya-man:10002320
 ya-man:10002535
