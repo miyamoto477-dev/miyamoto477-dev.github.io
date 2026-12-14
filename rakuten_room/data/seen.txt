@@ -48,6 +48,7 @@ auc-infuc:10000018
 auc-tokutoku:10062939
 aurora77:10000564
 azusa:10000180
+azusa:10000193
 babycresco:10000472
 baselab:10000308
 baselab:10000361
@@ -60,6 +61,7 @@ beautypark2017:10002301
 beautypark2017:10002719
 belipu:10000011
 beneru:10000014
+bestselectmart:10000537
 bicle:10000089
 body-care-ssr:10000107
 brightage-regain:10000021
@@ -190,6 +192,7 @@ kobe-beauty-labo:10000074
 kobe-beauty-labo:10000508
 kobe-beauty-labo:10000543
 kodawari-ichiban:10093260
+konbu-genzouya:10000772
 kouseisyouten:10001776
 koyama-p:10012324
 kukuya:10000117
@@ -250,6 +253,7 @@ milicute-himawari:10000017
 mishii-list:10000035
 mishii-list:10000240
 mishii-list:10001634
+mishii-list:10001896
 moroccanoil:10000064
 motebeauty:10000497
 motebeauty:10000839
@@ -269,12 +273,14 @@ naturalcosmetic:10000888
 naturalcosmetic:10001919
 naturavie:10000171
 naturavie:10000173
+nelture:10000104
 nemuri-seisakusyo:10000029
 next-online:10000242
 nissin-llc:10000011
 nissoplus:10000002
 nissoplus:10000007
 nissoplus:10000022
+nissoplus:10000201
 nissoplus:10000237
 norganic:10000076
 oga:10127229
@@ -306,6 +312,7 @@ realstyle4u:10000719
 realstyle4u:10000903
 realstyle4u:10002388
 relieved-life:10000005
+rempresa:10000003
 rennkou-syouji:10020183
 riceforce:10000021
 risou:10000380
@@ -331,6 +338,7 @@ shokunohakobune:10000189
 shokunohakobune:10000190
 sisterann:10000068
 skindesign:10000219
+sleepdays:10000012
 sleeptracker:10000753
 slow-foods:10000958
 smc:10000368
@@ -390,11 +398,13 @@ wavewave:10000010
 x-plosion:10000023
 ya-man:10002226
 ya-man:10002320
+ya-man:10002534
 ya-man:10002535
 yancomstore:10002085
 yasuhiko:10012229
 yminfo:10129100
 ymsk:10000461
+ymura7200:10000532
 yokadoh-shop:10000257
 yoshedirect:10000046
 you2han:10001336
