@@ -49,6 +49,7 @@ auc-tokutoku:10062939
 aurora77:10000564
 azusa:10000180
 azusa:10000193
+b-faith:10000012
 babycresco:10000472
 baselab:10000308
 baselab:10000361
@@ -93,6 +94,7 @@ e-kitchen:10096368
 e-kitchen:10097190
 e-kurashi:10000628
 elplus:10000797
+emiplus-kyowa:10000025
 enetroom:10149503
 ennshopstore:10000061
 enterb:10000010
@@ -121,6 +123,7 @@ fancl-shop:10009087
 fancl-shop:10009749
 fancl-shop:10009950
 fastep:10000113
+fastep:10000149
 felice1009:10000006
 firstmarket:10001645
 fromcocoro:10000347
@@ -166,6 +169,7 @@ hoshinoya-bodyscrub:10000007
 houseofrose-shop:10000037
 hugkumi:10000351
 iapos:10000018
+import-garden:10002646
 import-garden:10002770
 import-garden:10002802
 import-garden:10002858
@@ -199,6 +203,7 @@ kukuya:10000117
 kurashi-genson:10000010
 kyowashokken:10000091
 kyunan:10001074
+l-plus:10200970
 lacasta:10000464
 lasoie:10000000
 lasoie:10000023
@@ -252,6 +257,7 @@ mikirona:10000085
 milicute-himawari:10000017
 mishii-list:10000035
 mishii-list:10000240
+mishii-list:10000241
 mishii-list:10001634
 mishii-list:10001896
 moroccanoil:10000064
@@ -286,6 +292,8 @@ norganic:10000076
 oga:10127229
 oga:10200300
 orlando:10000103
+oryzae-foodcosme:10000067
+ossya:10000000
 otokukan:10000104
 p-antiaging:10000046
 p-antiaging:10000141
@@ -320,6 +328,7 @@ roomy:10014744
 roomy:10015651
 rosette-shop:10000008
 ru-collagen:10000136
+rumay-sz:10000716
 rush-mall:10012650
 saladcosmo:10001169
 salonmoon:10000000
@@ -345,6 +354,7 @@ smc:10000368
 smilelife-shop01:10000000
 sokamocka:10000002
 stars-store:10000116
+store-marufuku:10000404
 suisosum-shop:10000001
 suisosum-shop:10000003
 suisosum-shop:10000192
