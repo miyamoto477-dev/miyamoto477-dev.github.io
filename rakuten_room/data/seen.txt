@@ -40,10 +40,12 @@ areti:10000009
 areti:10000059
 areti:10000061
 areti:10000115
+askrtech:10000293
 asukapainting:10000028
 asukapainting:10000039
 atomya:10000151
 atomya:10000152
+auc-epsomsalt:10000002
 auc-infuc:10000018
 auc-tokutoku:10062939
 aurora77:10000564
@@ -61,6 +63,7 @@ baumjapan:10000010
 beautypark2017:10002301
 beautypark2017:10002719
 belipu:10000011
+bellelife2016:10001547
 beneru:10000014
 bestselectmart:10000537
 bicle:10000089
@@ -82,6 +85,7 @@ comodesukoyaka:10000643
 comodesukoyaka:10000666
 comodesukoyaka:10000746
 comodesukoyaka:10000941
+comodesukoyaka:10000943
 comodesukoyaka:10000974
 creaswing:10000015
 creaswing:10000017
@@ -125,6 +129,7 @@ fancl-shop:10009950
 fastep:10000113
 fastep:10000149
 felice1009:10000006
+fieldnew-store:10000090
 firstmarket:10001645
 fromcocoro:10000347
 fuchigami:10000345
@@ -170,6 +175,7 @@ houseofrose-shop:10000037
 hugkumi:10000351
 iapos:10000018
 import-garden:10002646
+import-garden:10002648
 import-garden:10002770
 import-garden:10002802
 import-garden:10002858
@@ -271,6 +277,7 @@ mottole-shop:10000212
 mpowjapan:10000823
 mtgec-beauty:10001978
 mtgec-beauty:10002142
+mtgec-beauty:10002313
 mugi-teshi:10000004
 nacre-beaute:10000006
 nagomisabo:10001629
@@ -324,6 +331,7 @@ rempresa:10000003
 rennkou-syouji:10020183
 riceforce:10000021
 risou:10000380
+romanrose:10001317
 roomy:10014744
 roomy:10015651
 rosette-shop:10000008
@@ -345,8 +353,10 @@ shirokuma-cosme:10000020
 shirokuma-cosme:10000077
 shokunohakobune:10000189
 shokunohakobune:10000190
+shokunohakobune:10000198
 sisterann:10000068
 skindesign:10000219
+sleep-plus:10003251
 sleepdays:10000012
 sleeptracker:10000753
 slow-foods:10000958
