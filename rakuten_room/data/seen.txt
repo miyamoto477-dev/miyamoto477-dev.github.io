@@ -84,6 +84,7 @@ coconial:10005056
 comodesukoyaka:10000643
 comodesukoyaka:10000666
 comodesukoyaka:10000746
+comodesukoyaka:10000778
 comodesukoyaka:10000941
 comodesukoyaka:10000943
 comodesukoyaka:10000974
@@ -94,6 +95,7 @@ delishop:10000271
 drci-labo:10000244
 drci-labo:10001919
 drink-partner:10000297
+e-kit:10042873
 e-kitchen:10096368
 e-kitchen:10097190
 e-kurashi:10000628
@@ -145,6 +147,7 @@ fujifilm-h:10000388
 fukuroyuri:10000240
 futon-outlet:10001102
 futon-outlet:10002239
+futurebox:10000658
 fuwawa01:10000431
 g-and-a:10000264
 galleries:10000106
@@ -163,6 +166,7 @@ hagoogi:10000213
 hanakokokurumi:10000168
 haramaki:10000001
 hc7:12451572
+healsshop:10000032
 higashi:10000066
 hiragana1:10000046
 hirunegao:10000003
@@ -198,6 +202,7 @@ kiehls:10000083
 kiso:10000088
 kiso:10000091
 kiso:10000153
+kisyubio-wakayama:10000196
 kobe-beauty-labo:10000074
 kobe-beauty-labo:10000508
 kobe-beauty-labo:10000543
@@ -226,6 +231,7 @@ lesthemo:10000002
 lesthemo:10000006
 lgo-2023:10000063
 libertylife:10000500
+libertylife:10000617
 lifejoy-shop:10000044
 lipaco:10000221
 llic:10000782
@@ -295,6 +301,7 @@ nissoplus:10000007
 nissoplus:10000022
 nissoplus:10000201
 nissoplus:10000237
+nk:10001209
 norganic:10000076
 oga:10127229
 oga:10200300
@@ -314,6 +321,7 @@ pururunhime:10000311
 pururunhime:10000419
 pururunhime:10000474
 pururunhime:10000926
+pururunhime:10000928
 pururunhime:10000929
 pururunhime:10000930
 pururunhime:10000993
@@ -343,6 +351,7 @@ salonmoon:10000000
 salonmoon:10000013
 salonmoon:10000045
 salua-eyemaskstore:10000000
+salua-eyemaskstore:10000010
 sara-style:10003229
 sasayama-bee:10000112
 shinnihonseiyaku:10000400
@@ -396,6 +405,7 @@ tora1983:10000536
 torreya-shop:10000029
 townland:10000033
 trade-abc:10012389
+trefle:10008995
 tripleshop:10000174
 tsukarenainemuri:10000077
 tsumugi-cosme:10000010
