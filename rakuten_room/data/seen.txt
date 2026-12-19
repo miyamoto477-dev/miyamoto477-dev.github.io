@@ -74,6 +74,7 @@ cetaphil-official-gkk:10000169
 chakasho-dina:10000354
 chashoan:10000979
 chouchou-store:10000006
+chouchou-store:10000080
 cicib:10002793
 clinique:10000149
 clinique:10001363
@@ -88,6 +89,7 @@ comodesukoyaka:10000778
 comodesukoyaka:10000941
 comodesukoyaka:10000943
 comodesukoyaka:10000974
+cosmenana:10012776
 creaswing:10000015
 creaswing:10000017
 dalba:10000011
@@ -162,6 +164,7 @@ globalroad:10001719
 goodlifegoooods:10000000
 goodlifestyle:10000167
 gracevally:10000008
+h-village:10000024
 hagoogi:10000213
 hanakokokurumi:10000168
 haramaki:10000001
@@ -186,6 +189,7 @@ import-garden:10002858
 import-garden:10002895
 importshopaqua:10000488
 importshopaqua:10008009
+irisplaza-r:10105807
 isis:10002024
 itoman:10000023
 itsube-souken:10000266
@@ -212,6 +216,7 @@ kouseisyouten:10001776
 koyama-p:10012324
 kukuya:10000117
 kurashi-genson:10000010
+kurashinetkan:10000008
 kyowashokken:10000091
 kyunan:10001074
 l-plus:10200970
@@ -237,6 +242,7 @@ lipaco:10000221
 llic:10000782
 llic:10000843
 llic:10000923
+llic:10000924
 lorelife:10000106
 lorelife:10000122
 lorelife:10000128
@@ -307,6 +313,7 @@ oga:10127229
 oga:10200300
 orlando:10000103
 oryzae-foodcosme:10000067
+oryzae-foodcosme:10000198
 ossya:10000000
 otokukan:10000104
 p-antiaging:10000046
@@ -320,6 +327,7 @@ plywood:10018034
 pururunhime:10000311
 pururunhime:10000419
 pururunhime:10000474
+pururunhime:10000612
 pururunhime:10000926
 pururunhime:10000928
 pururunhime:10000929
@@ -363,6 +371,7 @@ shirokuma-cosme:10000077
 shokunohakobune:10000189
 shokunohakobune:10000190
 shokunohakobune:10000198
+shoppuzzle:10000031
 sisterann:10000068
 skindesign:10000219
 sleep-plus:10003251
@@ -384,6 +393,7 @@ t-interior:10000230
 t-pro:10000053
 takami-labo:10000562
 takeuchi-labo:10000074
+takeuchi-labo:10000087
 takeuchi-labo:10000329
 tanakastore:10000187
 tea-agent:10001066
