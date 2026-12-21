@@ -10,6 +10,7 @@
 40s-skincare:10000164
 a-cueb:10000020
 a-cueb:10000286
+a-cueb:10000517
 a-cueb:10004890
 adom:10000158
 adpentel:10000085
@@ -68,6 +69,7 @@ beautypark2017:10002301
 beautypark2017:10002719
 belipu:10000011
 bellelife2016:10001547
+bellelife2016:10001565
 beneru:10000014
 bestselectmart:10000537
 bicle:10000089
@@ -175,6 +177,7 @@ haramaki:10000001
 hc7:12451572
 healsshop:10000032
 higashi:10000066
+hillslife:10000040
 hiragana1:10000046
 hirunegao:10000003
 hitidear:10000173
@@ -217,6 +220,7 @@ kobe-beauty-labo:10000508
 kobe-beauty-labo:10000543
 kodawari-ichiban:10093260
 konbu-genzouya:10000772
+korede-life:10000001
 kouseisyouten:10001776
 koyama-p:10012324
 kukuya:10000117
@@ -269,6 +273,7 @@ makuraken:10000001
 marble-inc:10000649
 marieanne-8:10000521
 marieanne-8:10000581
+mariness:10000057
 masayosiryouhin:10000072
 mcosme-style:10001779
 medlf:10000047
@@ -303,6 +308,7 @@ mugi-teshi:10000004
 nacre-beaute:10000006
 nagomisabo:10001629
 nagomisabo:10001630
+nakano-d:10021282
 naturalcosmetic:10000888
 naturalcosmetic:10001919
 naturavie:10000171
@@ -341,6 +347,7 @@ pururunhime:10000926
 pururunhime:10000928
 pururunhime:10000929
 pururunhime:10000930
+pururunhime:10000967
 pururunhime:10000993
 pycno:10004191
 q1st:10000002
@@ -369,6 +376,7 @@ salonmoon:10000013
 salonmoon:10000045
 salua-eyemaskstore:10000000
 salua-eyemaskstore:10000010
+salua-eyemaskstore:10000025
 sara-style:10003229
 sasayama-bee:10000112
 shinnihonseiyaku:10000400
@@ -420,10 +428,12 @@ tonyatonya:10000021
 tonyatonya:10000023
 tonyatonya:10000033
 tonyatonya:10000035
+tonyatonya:10000043
 tonyatonya:10000050
 tora1983:10000536
 torreya-shop:10000029
 townland:10000033
+townland:10005949
 trade-abc:10012389
 trefle:10008995
 tripleshop:10000174
