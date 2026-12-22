@@ -75,9 +75,11 @@ bestselectmart:10000537
 bicle:10000089
 body-care-ssr:10000107
 brightage-regain:10000021
+cadeauya:10000846
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
 chakasho-dina:10000354
+chapon:10000001
 chashoan:10000979
 chouchou-store:10000006
 chouchou-store:10000080
@@ -118,9 +120,11 @@ esteelauder:10001229
 esteelauder:10001235
 etvos:10000722
 exception5251:10000489
+exception5251:10000883
 excitech:10000034
 excitech:10000074
 excitech:10000303
+excitech:10000345
 f062111-higashine:10000452
 f192023-fujiyoshida:10000414
 f192139-koshu:10000474
@@ -197,6 +201,7 @@ import-garden:10002858
 import-garden:10002895
 importshopaqua:10000488
 importshopaqua:10008009
+inksc:10000453
 irisplaza-r:10105807
 isis:10002024
 itoman:10000023
@@ -230,6 +235,7 @@ kyowashokken:10000091
 kyunan:10001074
 l-plus:10200970
 lacasta:10000464
+landhomeshop:10000034
 lasoie:10000000
 lasoie:10000023
 latuna:10000005
@@ -343,6 +349,7 @@ pururunhime:10000311
 pururunhime:10000419
 pururunhime:10000474
 pururunhime:10000612
+pururunhime:10000925
 pururunhime:10000926
 pururunhime:10000928
 pururunhime:10000929
@@ -399,6 +406,7 @@ smc:10000368
 smilelife-shop01:10000000
 sokamocka:10000002
 stars-store:10000116
+steamcream:10000655
 store-marufuku:10000404
 suisosum-shop:10000001
 suisosum-shop:10000003
@@ -411,6 +419,7 @@ t-pro:10000053
 takami-labo:10000562
 takeuchi-labo:10000074
 takeuchi-labo:10000087
+takeuchi-labo:10000301
 takeuchi-labo:10000329
 tanakastore:10000187
 tea-agent:10001066
@@ -420,6 +429,7 @@ tenman-kosho-yakubo:10000039
 tescom-japan:10000036
 the-beautopia:10000002
 thetoplandgiftstore:10000095
+tirtir:10000854
 tokiiro64:10000002
 tokiiro64:10000016
 tokyobiken:10000038
