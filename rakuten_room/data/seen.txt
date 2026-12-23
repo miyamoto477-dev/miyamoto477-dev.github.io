@@ -76,6 +76,7 @@ bicle:10000089
 body-care-ssr:10000107
 brightage-regain:10000021
 cadeauya:10000846
+cadeauya:10001017
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
 chakasho-dina:10000354
@@ -87,6 +88,7 @@ cicib:10002793
 clinique:10000149
 clinique:10001363
 cliojapan:10000012
+cocobeau:10003492
 cocofashop:10000028
 cocofashop:10000031
 coconial:10005056
@@ -117,6 +119,7 @@ enterb:10000010
 enterb:10000148
 esteelauder:10001228
 esteelauder:10001229
+esteelauder:10001234
 esteelauder:10001235
 etvos:10000722
 exception5251:10000489
@@ -126,6 +129,7 @@ excitech:10000074
 excitech:10000303
 excitech:10000345
 f062111-higashine:10000452
+f092096-moka:10000046
 f192023-fujiyoshida:10000414
 f192139-koshu:10000474
 f202118-nakano:10000622
@@ -210,6 +214,7 @@ itsumococo:10000000
 jewlinge:10006247
 k-home:10062336
 k-kitchen:10113653
+k-kitchen:10116560
 k222:10000018
 katariyashop:10000441
 kerastase-varie:10000003
@@ -275,6 +280,7 @@ lululun-shop:10000476
 lululun-shop:10000560
 mahou-soap:10000235
 mahou-soap:10000422
+mahou-soap:10000423
 makuraken:10000001
 marble-inc:10000649
 marieanne-8:10000521
@@ -315,6 +321,7 @@ nacre-beaute:10000006
 nagomisabo:10001629
 nagomisabo:10001630
 nakano-d:10021282
+naturalcosmetic:10000564
 naturalcosmetic:10000888
 naturalcosmetic:10001919
 naturavie:10000171
@@ -347,6 +354,7 @@ plywood:10002234
 plywood:10018034
 pururunhime:10000311
 pururunhime:10000419
+pururunhime:10000421
 pururunhime:10000474
 pururunhime:10000612
 pururunhime:10000925
@@ -440,6 +448,8 @@ tonyatonya:10000033
 tonyatonya:10000035
 tonyatonya:10000043
 tonyatonya:10000050
+tonyatonya:10000075
+toolandmeal:10002700
 tora1983:10000536
 torreya-shop:10000029
 townland:10000033
