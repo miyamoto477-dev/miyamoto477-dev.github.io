@@ -27,12 +27,14 @@ akaran:10000049
 albumec:10000896
 albumec:10001525
 albumec:10001585
+amelion:10000114
 amelion:10000115
 amelion:10000150
 amuood:10000762
 amuood:10001170
 angfa:10008736
 angfa:10008770
+angfa:10009680
 aooka:10000097
 aooka:10000827
 apm24:10002122
@@ -79,6 +81,8 @@ body-care-ssr:10000107
 brightage-regain:10000021
 cadeauya:10000846
 cadeauya:10001017
+cerapla:10000000
+cereales:10000200
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
 chakasho-dina:10000354
@@ -133,6 +137,7 @@ excitech:10000345
 f062111-higashine:10000452
 f092096-moka:10000046
 f192023-fujiyoshida:10000414
+f192023-fujiyoshida:10001948
 f192139-koshu:10000474
 f192139-koshu:10000974
 f202118-nakano:10000622
@@ -225,11 +230,13 @@ kerastase-varie:10000003
 kerastase-varie:10000005
 kiehls:10000018
 kiehls:10000083
+kirara88:10000195
 kiso:10000088
 kiso:10000091
 kiso:10000153
 kisyubio-wakayama:10000196
 kobe-beauty-labo:10000074
+kobe-beauty-labo:10000224
 kobe-beauty-labo:10000508
 kobe-beauty-labo:10000543
 kodawari-ichiban:10093260
@@ -329,6 +336,7 @@ naturalcosmetic:10000564
 naturalcosmetic:10000707
 naturalcosmetic:10000888
 naturalcosmetic:10001919
+naturalcosmetic:10001946
 naturavie:10000171
 naturavie:10000173
 nelture:10000104
@@ -405,6 +413,7 @@ shinnihonseiyaku:10000400
 shinnihonseiyaku:10000478
 shinnihonseiyaku:10000479
 shinnihonseiyaku:10000695
+shiomipharmacy:10000470
 shirokuma-cosme:10000020
 shirokuma-cosme:10000077
 shokunohakobune:10000189
@@ -450,6 +459,7 @@ tokiiro64:10000002
 tokiiro64:10000016
 tokyobiken:10000038
 tonyatonya:10000001
+tonyatonya:10000002
 tonyatonya:10000021
 tonyatonya:10000023
 tonyatonya:10000033
