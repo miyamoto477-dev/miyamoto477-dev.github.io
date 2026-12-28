@@ -86,7 +86,9 @@ cerapla:10000000
 cereales:10000200
 cetaphil-official-gkk:10000149
 cetaphil-official-gkk:10000169
+chainon:10000019
 chakasho-dina:10000354
+chapon:10000000
 chapon:10000001
 chashoan:10000979
 chouchou-store:10000006
@@ -128,6 +130,7 @@ enetroom:10149503
 ennshopstore:10000061
 enterb:10000010
 enterb:10000148
+esteelauder:10000743
 esteelauder:10001228
 esteelauder:10001229
 esteelauder:10001234
@@ -141,6 +144,7 @@ excitech:10000303
 excitech:10000345
 f062111-higashine:10000452
 f092096-moka:10000046
+f192015-kofu:10003416
 f192023-fujiyoshida:10000414
 f192023-fujiyoshida:10001948
 f192139-koshu:10000474
@@ -285,6 +289,7 @@ llic:10000843
 llic:10000867
 llic:10000923
 llic:10000924
+lohas1:10011216
 lorelife:10000106
 lorelife:10000122
 lorelife:10000128
@@ -304,6 +309,7 @@ mahou-soap:10000423
 makuraken:10000001
 marble-inc:10000649
 marieanne-8:10000521
+marieanne-8:10000573
 marieanne-8:10000581
 mariness:10000057
 masayosiryouhin:10000072
@@ -413,6 +419,7 @@ rosette-shop:10000008
 ru-collagen:10000136
 rumay-sz:10000716
 rush-mall:10012650
+rush-mall:10016963
 saladcosmo:10001169
 salonmoon:10000000
 salonmoon:10000013
@@ -453,6 +460,7 @@ suisosum-shop:10000001
 suisosum-shop:10000003
 suisosum-shop:10000192
 suisosum-shop:10000193
+suisosum-shop:10000215
 suisosum-shop:10000217
 sumisumiko:10000200
 t-interior:10000230
@@ -500,6 +508,7 @@ tsurunishi:10000267
 tsurunishi:10000288
 tsurunishi:10000666
 tsurunishi:10000761
+tsurunishi:10000943
 tsurunishi:10000951
 tsurunishi:10001209
 tuyakami:10014489
@@ -536,5 +545,6 @@ yuukiseiyaku:10001090
 yuyanotemiyage:10000001
 yuyanotemiyage:10000526
 z-mall:10015553
+zenbofficial:10000059
 zensho:10000019
 znewmark:10000597
