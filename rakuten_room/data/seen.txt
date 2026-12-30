@@ -78,8 +78,10 @@ bellelife2016:10001547
 bellelife2016:10001565
 beneru:10000014
 bestselectmart:10000537
+bestselectmart:10000538
 bicle:10000089
 body-care-ssr:10000107
+bodyplus:10001727
 brightage-regain:10000021
 cadeauya:10000846
 cadeauya:10001017
@@ -92,6 +94,7 @@ chakasho-dina:10000354
 chapon:10000000
 chapon:10000001
 chashoan:10000979
+cherie-brin:10000173
 chouchou-store:10000006
 chouchou-store:10000080
 cicib:10002793
@@ -103,6 +106,7 @@ cocobeau:10003492
 cocofashop:10000028
 cocofashop:10000031
 coconial:10000640
+coconial:10002689
 coconial:10005056
 comodesukoyaka:10000643
 comodesukoyaka:10000666
@@ -117,6 +121,7 @@ cosmest-1:10000929
 creaswing:10000015
 creaswing:10000017
 dalba:10000011
+dalba:10000272
 delishop:10000271
 drci-labo:10000244
 drci-labo:10001919
@@ -126,6 +131,7 @@ e-kitchen:10096368
 e-kitchen:10097190
 e-kitchen:10097191
 e-kurashi:10000628
+edinburghnaturalskinca:10000015
 elplus:10000797
 emiplus-kyowa:10000025
 enetroom:10149503
@@ -157,6 +163,7 @@ f222038-numazu:10000205
 f261009-kyoto:10001566
 f261009-kyoto:10005363
 f303615-yuasa:10003212
+f303615-yuasa:10008143
 f303666-aridagawa:10001467
 f334618-yakage:10000039
 f404012-kotake:10000550
@@ -203,6 +210,7 @@ globalroad:10001719
 goodlifegoooods:10000000
 goodlifestyle:10000167
 gracevally:10000008
+greenspoon:10000118
 h-village:10000024
 hagoogi:10000213
 hanakokokurumi:10000168
@@ -336,6 +344,7 @@ mishii-list:10000240
 mishii-list:10000241
 mishii-list:10001634
 mishii-list:10001896
+mishii-list:10001989
 mmoon:10000622
 moroccanoil:10000064
 motebeauty:10000497
@@ -459,6 +468,7 @@ sleep-plus:10003251
 sleepdays:10000012
 sleeptracker:10000753
 slow-foods:10000958
+slow-foods:10003596
 smc:10000368
 smilelife-shop01:10000000
 sokamocka:10000002
