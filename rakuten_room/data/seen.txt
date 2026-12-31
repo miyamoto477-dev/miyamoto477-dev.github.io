@@ -2,6 +2,7 @@
 129-ink:10000016
 129-ink:10000018
 129-ink:10000025
+129-ink:10000027
 129-ink:10000036
 129-ink:10000047
 129-ink:10000053
@@ -116,6 +117,7 @@ comodesukoyaka:10000867
 comodesukoyaka:10000941
 comodesukoyaka:10000943
 comodesukoyaka:10000974
+cosmediva:10004854
 cosmenana:10012776
 cosmest-1:10000929
 creaswing:10000015
@@ -210,6 +212,7 @@ globalroad:10001719
 goodlifegoooods:10000000
 goodlifestyle:10000167
 gracevally:10000008
+greenspoon:10000048
 greenspoon:10000118
 h-village:10000024
 hagoogi:10000213
@@ -318,6 +321,7 @@ luire:10006188
 lululun-shop:10000189
 lululun-shop:10000476
 lululun-shop:10000560
+lumeland:10000143
 mahou-soap:10000235
 mahou-soap:10000422
 mahou-soap:10000423
@@ -381,6 +385,7 @@ nissoplus:10000007
 nissoplus:10000022
 nissoplus:10000201
 nissoplus:10000237
+nissoplus:10000250
 nk:10001209
 norganic:10000076
 oga:10127229
@@ -530,6 +535,7 @@ tsurunishi:10000666
 tsurunishi:10000761
 tsurunishi:10000943
 tsurunishi:10000951
+tsurunishi:10001019
 tsurunishi:10001209
 tuyakami:10014489
 tvert:10000045
@@ -565,6 +571,7 @@ yuukiseiyaku:10001090
 yuyanotemiyage:10000001
 yuyanotemiyage:10000526
 z-mall:10015553
+zenbofficial:10000021
 zenbofficial:10000059
 zensho:10000019
 znewmark:10000597
