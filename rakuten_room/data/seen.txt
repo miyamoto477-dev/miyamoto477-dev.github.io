@@ -1,6 +1,7 @@
 129-ink:10000000
 129-ink:10000002
 129-ink:10000016
+129-ink:10000017
 129-ink:10000018
 129-ink:10000025
 129-ink:10000027
@@ -17,6 +18,7 @@ a-cueb:10004890
 adom:10000158
 adpentel:10000085
 aequalis:10000098
+afc:10033428
 agetuya:10000048
 ai-corp:10000035
 aibeaute:10000029
@@ -43,6 +45,7 @@ apm24:10002122
 apm24:10002135
 apm24:10002137
 apm24:10002365
+apm24:10002385
 areti:10000009
 areti:10000059
 areti:10000061
@@ -54,6 +57,7 @@ asukapainting:10000039
 atlas-online:10001267
 atomya:10000151
 atomya:10000152
+attenir:10000231
 attenir:10000451
 auc-epsomsalt:10000002
 auc-garlic:10000596
@@ -327,6 +331,7 @@ lululun-shop:10000189
 lululun-shop:10000476
 lululun-shop:10000560
 lumeland:10000143
+madonna-lili:10000004
 mahou-soap:10000235
 mahou-soap:10000422
 mahou-soap:10000423
@@ -497,6 +502,7 @@ suisosum-shop:10000193
 suisosum-shop:10000215
 suisosum-shop:10000217
 sumisumiko:10000200
+sweet-devil:10002824
 t-interior:10000230
 t-pro:10000053
 takami-labo:10000562
@@ -563,8 +569,11 @@ ya-man:10002320
 ya-man:10002534
 ya-man:10002535
 yama-oatmeal-institute:10000000
+yamagoiida:10000077
 yancomstore:10002085
+yangzi81:10000284
 yasuhiko:10012229
+yiprefer:10001544
 yminfo:10129100
 ymsk:10000461
 ymsk:10005779
